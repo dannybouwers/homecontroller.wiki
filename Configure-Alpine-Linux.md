@@ -1,6 +1,6 @@
 To install Docker and Docker-Compose, community repositories should be enabled. Edit the file `/etc/apk/repositories` using an editor (e.g. vi) and uncomment the line that points to the "community" directory (i.e. `https://<mirror-server>/alpine/<version>/community`).
 
-## Install and start docker
+# Install and start docker
 ```bash
 apk update # update package list since community repository is added
 apk add docker docker-compose # install docker and docker compose
@@ -8,7 +8,7 @@ rc-update add docker boot # configure docker to start at boot
 service docker start # start docker
 ```
 
-## Create user
+# Create user
 Login on the server as root and create a user
 ```bash
 adduser USERNAME
@@ -17,7 +17,7 @@ addgroup USERNAME docker
 addgroup USERNAME users
 ```
 
-## Secure accounts
+# Secure accounts
 For optimal security, I don't want to expose the root user to SSH and only create SSH enabled users without password (but with keys).
 
 Add your public key by running this command on the machine from which you want to login (assuming you already generated a key pair)
