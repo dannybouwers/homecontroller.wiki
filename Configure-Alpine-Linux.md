@@ -17,6 +17,13 @@ addgroup USERNAME docker
 addgroup USERNAME users
 ```
 
+# Add SSH
+```bash
+apk add openssh
+rc-update add sshd
+service sshd start
+```
+
 # Secure accounts
 For optimal security, I don't want to expose the root user to SSH and only create SSH enabled users without password (but with keys).
 
